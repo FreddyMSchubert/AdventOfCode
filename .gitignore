@@ -5,3 +5,4 @@ christmasIsComing
 *.o
 .idea
 *.iml
+**/*/input.txt

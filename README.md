@@ -8,7 +8,8 @@ My goal is to use an entirely different language each year to challenge myself a
 
 - 2024 -> C++
 - 2025 -> Java
-- 2026 -> who knows
+- 2026 -> C#
+- 2027 -> Who knows?
 
 ```
 ###############################
