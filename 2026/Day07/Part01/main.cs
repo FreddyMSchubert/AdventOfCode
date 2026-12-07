@@ -40,7 +40,6 @@ while (true)
 }
 
 Console.WriteLine("SHOVEL is at " + locations["SHOVEL"].x + "," + locations["SHOVEL"].y);
-Console.WriteLine("X is at " + locations["X"].x + "," + locations["X"].y);
 
 bool tryResolveAbsolute(string location, int x, int y)
 {
