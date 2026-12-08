@@ -1,6 +1,6 @@
 # [Advent of Code](https://adventofcode.com/)
 
-Warning, these were coded in the name of speed, not efficiency, readability, or literally anything that is a sign of good code.
+Warning, these were coded in the name of speed, not efficiency, readability, or literally anything that is a sign of nice code.
 
 My goal is to use an entirely different language each year to challenge myself and broaden my coding horizon.
 
